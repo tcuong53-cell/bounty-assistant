@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/reports/
+data/patches/
+data/issues_snapshot.json

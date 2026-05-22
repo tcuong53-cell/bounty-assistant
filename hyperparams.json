@@ -1,0 +1,29 @@
+{
+  "budget_control": {
+    "strategy": "FULL-TRACK",
+    "max_cost_limit_per_issue_usd": 2.0,
+    "max_cycles_per_bug": 30,
+    "force_temperature_to_one_on_reasoning_models": true
+  },
+  "repetition_handling": {
+    "duplicate_action_prevention": "RESTRICT",
+    "max_repeated_commands_allowed": 2,
+    "action_cooldown_turns": 5
+  },
+  "compaction_pipeline": {
+    "enable_micro_compaction": true,
+    "tool_output_char_limit": 3000,
+    "summarize_history_every_n_turns": 10
+  },
+  "fault_localization": {
+    "max_candidate_files": 5,
+    "file_scan_char_limit": 20000,
+    "window_lines": 100,
+    "max_context_chars": 90000
+  },
+  "verification_strategy": {
+    "run_linter_before_commit": true,
+    "require_reproduction_test_pass": true,
+    "sast_check_tool": "CodeQL"
+  }
+}
